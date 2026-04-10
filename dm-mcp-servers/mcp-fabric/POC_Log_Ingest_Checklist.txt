@@ -1,0 +1,17 @@
+﻿POC Log Ingest Checklist
+
+1) Locate the JSONL log file:
+   C:\Users\marianna.karniouchin\Desktop\MK\Codex\dm-mcp-servers\mcp-fabric\log\fabric_dev_rw.jsonl
+
+2) Copy the JSONL file into Lakehouse Files:
+   Files/mcp_run_log/
+
+3) Run the log ingestion notebook in Fabric:
+   Notebook name: MCP_Log_Ingest_Notebook
+   (Or use item id: 7646dabf-3156-493f-bed5-ac517240d8f2)
+
+4) Verify the table in Lakehouse:
+   mcp_run_log
+
+Notes:
+- This is a POC flow. For production, automate file transfer and schedule the ingestion notebook.

@@ -1,0 +1,21 @@
+{
+  "name": "@dm/mcp-fabric",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev:ro": "node src/server_ro.js",
+    "dev:rw": "node src/server_dev.js"
+  },
+  "dependencies": {
+    "@azure/identity": "^4.2.1",
+    "@modelcontextprotocol/sdk": "^1.17.5",
+    "axios": "^1.7.7",
+    "dotenv": "^16.4.5",
+    "mssql": "^12.2.0",
+    "zod": "^3.25.0"
+  }
+}
